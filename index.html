@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>COSMOBIT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="COSMOBIT: aprende astronomía y astrofísica con ASTRO. Lecciones, exámenes, laboratorio espacial y diccionario astronómico.">
+<meta name="theme-color" content="#070b25">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"><i class="gx"></i><i class="pl p1"></i><i class="pl p2"></i></div>
+<svg width="0" height="0" style="position:absolute"><defs><radialGradient id="gx" cx=".6" cy=".4" r=".75"><stop offset="0" stop-color="#6a48e0"/><stop offset=".3" stop-color="#1a1d6e"/><stop offset="1" stop-color="#050720"/></radialGradient></defs></svg>
+<div id="splash"><div class="big av in"></div><h1>COSMOBIT</h1><p class="m">Aprende astronomía y astrofísica con ASTRO</p><button class="btn" style="max-width:320px" onclick="start()">🚀 ¡Despegar!</button></div>
+<div id="top"></div><div id="main"></div>
+<div id="dock"><div class="av"></div><div id="sub" hidden></div></div>
+<div id="fx"></div><div id="toast" hidden></div>
+<nav>
+<button data-v="home" onclick="show('home')">🏠<small>Inicio</small></button>
+<button data-v="learn" onclick="show('learn')">📚<small>Aprender</small></button>
+<button data-v="exam" onclick="show('exam')">📝<small>Examen</small></button>
+<button data-v="lab" onclick="show('lab')">🔬<small>Lab</small></button>
+<button data-v="more" onclick="show('more')">⭐<small>Más</small></button>
+</nav>
+<noscript>COSMOBIT necesita JavaScript para funcionar.</noscript>
+<script src="script.js"></script>
+</body>
+</html>
